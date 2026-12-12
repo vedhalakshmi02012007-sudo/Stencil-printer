@@ -56,11 +56,13 @@ The major function of a semi-automatic PCB stencil printer is to ensure precise,
 # Output:
 
 ## Bare Board:
-![Uploading image.png…]()
+<img width="1192" height="1600" alt="image" src="https://github.com/user-attachments/assets/6f95679e-ef47-47b9-8435-79262de6b8b0" />
+
 
 
 ## Bare board with soldering Paste:
-![Uploading image.png…]()
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/4399764d-6058-4882-8a54-d9602bb7f2b2" />
+
 
 
 
